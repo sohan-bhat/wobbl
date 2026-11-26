@@ -258,7 +258,7 @@ export function stepFlows(part, f, hpx) {
 }
 
 /**
- * A heat run's air (scripts/sitegen/export_playback.py still_air): the lines of its estimated plume as tracers,
+ * A heat run's air (scripts/export_playback.py still_air): the lines of its estimated plume as tracers,
  * colored cool to warm by the air's rise above the room, with the plume's speed and warming
  * following the warm up: speed as its share of the steady rise to the speed_exp, warming to the rise_exp.
  * Returns the tracers and part.flowRate's function, or null.

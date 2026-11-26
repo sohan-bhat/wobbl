@@ -8,7 +8,7 @@ it with its fields in the coding scripts/export_site_part.py uses for the landin
 page's part: a walk across the surface, integers on fixed steps, prediction residuals
 split into byte planes, then gzip. The page decodes it with part.js.
 
-    python scripts/sitegen/export_playback.py --examples ~/code/wobbl/examples
+    python scripts/export_playback.py --examples ~/code/wobbl/examples
 
 What each kind of run plays, and why it is exact:
 
@@ -55,8 +55,8 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT / "scripts" / "sitegen"), str(ROOT / "scripts"), str(ROOT / "src")]
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "src")]
 from export_site_part import boundary, decode, number, planes, residuals, walk  # noqa: E402
 from wobbl.report.render import _surface_normal_at, _view_dir  # noqa: E402
 

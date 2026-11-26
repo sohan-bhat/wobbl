@@ -1,5 +1,5 @@
 // A run's playback file, decoded and laid out for the GPU. It runs in play-worker.js, off the page's
-// main thread. The files come from scripts/sitegen/export_playback.py, in the coding the landing page's
+// main thread. The files come from scripts/export_playback.py, in the coding the landing page's
 // part uses (scripts/export_site_part.py), so the byte planes, the residuals and the smooth shading are
 // part.js's own.
 import { creases, integers, planes, shade } from './part.js';

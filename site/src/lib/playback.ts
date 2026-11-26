@@ -1,5 +1,5 @@
 // The live playback of strength and heat runs on the example pages. Everything here is read from
-// public/data/play/<example>.json, which scripts/sitegen/export_playback.py writes from each run's own
+// public/data/play/<example>.json, which scripts/export_playback.py writes from each run's own
 // results; the page plays the run back from the binary file it names and, before any script runs or
 // where the 3D view cannot run, shows the final state with the answer.
 import { existsSync, readFileSync } from 'node:fs';
